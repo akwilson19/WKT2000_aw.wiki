@@ -1,4 +1,4 @@
-h1: # This is a new page - we continue with our exploration
+# h1: # This is a new page - we continue with our exploration
 
 h2: ## This is a new page - we continue with our exploration
 
