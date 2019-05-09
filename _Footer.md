@@ -1,1 +1,1 @@
-My Wiki for WKT 2000
+My Wiki for WKT 2000 footer
