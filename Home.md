@@ -37,6 +37,4 @@ GRTensorIII supports basis and NP calculations as well as calculations for hyper
 
 To download click on "Clone or Download" above.
 
-Instructions on how to install the package are on the Wiki tab for this project in GITLAB (https://github.com/grtensor/grtensor/wiki)
-
 Documentation is provided in docs/ and a large number of sample Maple worksheets.
