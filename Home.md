@@ -2,7 +2,7 @@ Welcome to the WKT2000_aw wiki!
 
 This wiki will be used to explore possibilities for documentation.
 
-Information pulled from grtensor:
+The following information was pulled from grtensor:
 
 Version 2.2 Oct 1, 2018
 
