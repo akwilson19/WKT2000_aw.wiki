@@ -4,5 +4,5 @@ h2: ## This is a new page - we continue with our exploration
 
 h3: ### This is a new page - we continue with our exploration
 
-HR (horizontal rule)
+HR (horizontal rule) see below
 ***
