@@ -6,7 +6,7 @@ This is the sidebar for my wiki page
 
 [Installation Documentation](https://github.com/akwilson19/WKT2000_aw/wiki/Installation-Documentation)
 
-[Information](https://github.com/akwilson19/WKT2000_aw/wiki/Information)
+[Project Information](https://github.com/akwilson19/WKT2000_aw/wiki/Project-Information)
 
 
 
