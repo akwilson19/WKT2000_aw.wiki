@@ -1,1 +1,1 @@
-My Wiki
+My Wiki for WKT 2000
