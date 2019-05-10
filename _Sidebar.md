@@ -8,5 +8,6 @@ This is the sidebar for my wiki page
 
 [Project Information](https://github.com/akwilson19/WKT2000_aw/wiki/Project-Information)
 
+[Mathematical Equations](https://github.com/akwilson19/WKT2000_aw/wiki/_Sidebar/_edit)
 
 
