@@ -9,10 +9,21 @@ GRTensorIII requires Maple 18 or later from http://www.maplesoft.com/
 GRTensorIII is intended to work on all platforms (PC, Mac or Linux). It has been validated on Mac (ElCap/Sierra), Linux (Ubuntu 14.04) using Maple 2015 and 2016. Please report any compatibility issues to the support email grtensor3@gmail.com.
 
 ***
+# Downloading
 
-* [About GRTensor III](https://github.com/akwilson19/WKT2000_aw/wiki/About-GRTensor-III)
+## Non-GIT users:
+
+Click the "Code" tab in the GitHub toolbar above this page
+Click the green "Clone or Download" button on the right-hand side
+Select "Download ZIP"
+## Git Users
+
+Clone the repository in a directory on your computer. git clone https://github.com/grtensor/grtensor.git
+
+***
+
 * [Release Notes](https://github.com/akwilson19/WKT2000_aw/wiki/Release-Notes)
-* [Downloading, Installation and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Downloading,-Installation-and-Setup)
+* [Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Downloading,-Installation-and-Setup)
 * [Getting Started](https://github.com/akwilson19/WKT2000_aw/wiki/Getting-Started)
 * Support Questions -- You can contact support at grtensor3@gmail.com.
 
