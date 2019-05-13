@@ -4,7 +4,6 @@
 
 * [About GRTensor III](https://github.com/akwilson19/WKT2000_aw/wiki/About-GRTensor-III)
 * Version fixes
-* Downloading and Installation
-* Setup of GRTensor III
+* Downloading, Installation and Setup
 * Getting Started
 * Support Questions
