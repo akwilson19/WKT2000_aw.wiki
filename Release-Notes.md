@@ -1,4 +1,4 @@
-# GRTensorIII
+# GRTensor III
 
 ### Oct 1, 2018: GRIII is now compatible with Maple 2018. Fix in version 2.2
 
