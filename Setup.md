@@ -1,14 +1,3 @@
-# Downloading
-
-## Non-GIT users:
-
-Click the "Code" tab in the GitHub toolbar above this page
-Click the green "Clone or Download" button on the right-hand side
-Select "Download ZIP"
-## Git Users
-
-Clone the repository in a directory on your computer. git clone https://github.com/grtensor/grtensor.git
-
 # Setup
 
 GRTensorIII is provided as Maple package in the lib/ directory of the project. This lib directory needs to be included in your Maple library path.
