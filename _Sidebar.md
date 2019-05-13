@@ -6,7 +6,7 @@
 
 **Install instructions**
 
-* [Installation Documentation](https://github.com/akwilson19/WKT2000_aw/wiki/Installation-Documentation)
+* [Downloading, Installation and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Downloading,-Installation-and-Setup)
 
 **Other Documents**
 
