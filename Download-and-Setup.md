@@ -1,5 +1,13 @@
 # Download
 
+### Non-GIT users:
+
+Click the "Code" tab in the GitHub toolbar above this page
+Click the green "Clone or Download" button on the right-hand side
+Select "Download ZIP"
+### Git Users
+
+Clone the repository in a directory on your computer. git clone https://github.com/grtensor/grtensor.git
 
 # Setup
 
@@ -33,5 +41,4 @@ It is then useful to ensure you have a suitable path set for loading and saving 
 grOptionMetricPath can be configured by assignment in the Maple session or set in your .mapleinit file.
 
 GRTensorIII contains a new option variable grOptionMapletInput (default true). More recent Maple releases have made dialog box input the default mode. The interactive routines in GRTensorIII now use these dialogs by default. If this is not desired, set this option variable to false. See ?groptions for a description of all the options for GRTensorIII.
-
 
