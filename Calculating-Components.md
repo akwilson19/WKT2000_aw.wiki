@@ -1,4 +1,12 @@
 # Calculating components
+
+## Black holes - Schwarzschild
+
+## Cosmology - FRW
+
+
+***
+
 Tensors are specified by their name and index configuration, using the abbreviations dn and up to indicate covariant and contravariant indices, respectively. For instance, the Ricci tensor could be referenced  
 
 R(dn,dn) (= Rab), R(up,dn) (= Rab), R(bup,bdn) (= R(a) ), (b)
