@@ -1,4 +1,4 @@
-**Pro-type wiki for GRTensor III**
+**Pro-type wiki Sidebar for GRTensor III**
 
 * [Home page](https://github.com/akwilson19/WKT2000_aw/wiki)
 
