@@ -5,6 +5,7 @@
 **Install instructions**
 * [Downloading, Installation and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Downloading,-Installation-and-Setup)
 * [Release Notes](https://github.com/akwilson19/WKT2000_aw/wiki/Release-Notes)
+* [Getting Started](https://github.com/akwilson19/WKT2000_aw/wiki/Getting-Started)
 
 **Other Documents**
 * [Mathematical Equations](https://github.com/akwilson19/WKT2000_aw/wiki/Mathematical-Equations)
