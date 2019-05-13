@@ -9,7 +9,7 @@ GRTensorIII requires Maple 18 or later from http://www.maplesoft.com/
 GRTensorIII is intended to work on all platforms (PC, Mac or Linux). It has been validated on Mac (ElCap/Sierra), Linux (Ubuntu 14.04) using Maple 2015 and 2016. Please report any compatibility issues to the support email grtensor3@gmail.com.
 
 ***
-# Downloading
+# Download
 
 ## Non-GIT users:
 
