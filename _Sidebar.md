@@ -2,7 +2,7 @@
 
 * [Home page](https://github.com/akwilson19/WKT2000_aw/wiki)
 
-* [Project Information](https://github.com/akwilson19/WKT2000_aw/wiki/Project-Information)
+* [About GRTensor III](https://github.com/akwilson19/WKT2000_aw/wiki/About-GRTensor-III)
 
 **Install instructions**
 
