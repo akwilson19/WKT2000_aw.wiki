@@ -9,3 +9,4 @@
 
 **Other Documents**
 * [Introduction and Overview](https://github.com/akwilson19/WKT2000_aw/wiki/Introduction-and-Overview)
+* [Start Up](https://github.com/akwilson19/WKT2000_aw/wiki/Start-Up)
