@@ -1,5 +1,3 @@
-# Welcome to GRTensor III Documentation - prototype
-
 ## About GRTensor III
 
 GRTensorIII is a package for the Maple computer algebra system to perform component and basis calculations for General Relativity. It defines a large number of standard tensor, basis and NP objects. It also allows new objects to be defined and calculated. It is used to calculate objects of interest in specific spacetimes. It allows the entry of new spacetimes in tensor or basis form interactively.
