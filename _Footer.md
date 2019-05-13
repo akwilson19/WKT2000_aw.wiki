@@ -1,1 +1,1 @@
-My Wiki for WKT 2000 footer
+GRTensor III - wiki footer
