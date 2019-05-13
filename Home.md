@@ -20,11 +20,10 @@ Select "Download ZIP"
 
 Clone the repository in a directory on your computer. git clone https://github.com/grtensor/grtensor.git
 
-See Download and Setup
+See [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup) for more information.
 ***
 
 * [Release Notes](https://github.com/akwilson19/WKT2000_aw/wiki/Release-Notes)
-* [Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Setup)
 * [Getting Started](https://github.com/akwilson19/WKT2000_aw/wiki/Getting-Started)
 * Support Questions -- You can contact support at grtensor3@gmail.com.
 
