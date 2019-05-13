@@ -23,7 +23,7 @@ Clone the repository in a directory on your computer. git clone https://github.c
 ***
 
 * [Release Notes](https://github.com/akwilson19/WKT2000_aw/wiki/Release-Notes)
-* [Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Downloading,-Installation-and-Setup)
+* [Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Setup)
 * [Getting Started](https://github.com/akwilson19/WKT2000_aw/wiki/Getting-Started)
 * Support Questions -- You can contact support at grtensor3@gmail.com.
 
