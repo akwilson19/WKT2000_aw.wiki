@@ -60,6 +60,8 @@ dt
    > Q:=0:
 > grdisplay(   ):
 
+***
+
 ## Conventions
 GRTensorIII can perform tensor calculations in any number of dimensions and for symmetric met- rics of arbitrary signature. Tensor indices generally take values from 1 . . . n in an n-dimensional spacetime.
 
