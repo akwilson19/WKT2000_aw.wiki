@@ -1,4 +1,3 @@
-# Defining new tensors
 Finally, we describe a facility which exists within GRTensorIII for defining tensors which are not part of the standard object libraries. 
 
 **Here we define the Bel-Robinson tensor**,  
