@@ -4,5 +4,5 @@
 
 
 ### PDF versions
-* [sphericalvacuum as PDF](https://github.com/akwilson19/WKT2000_aw/blob/master/doc_worksheets/sphericalVacuum.pdf)
+* [sphericalvacuum as PDF](https://github.com/akwilson19/WKT2000_aw/blob/master/doc_worksheets/SphericalVacuum.pdf)
 * [blackhole as PDF](https://github.com/akwilson19/WKT2000_aw/blob/master/doc_worksheets/blackhole.pdf) 
