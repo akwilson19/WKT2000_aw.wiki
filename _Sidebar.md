@@ -2,7 +2,7 @@
 * [Home page](https://github.com/akwilson19/WKT2000_aw/wiki)
 
 **Install instructions**
-* [Install and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Install-and-Setup)
+* [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup)
 * [Release Notes](https://github.com/akwilson19/WKT2000_aw/wiki/Release-Notes)
 * [Getting Started](https://github.com/akwilson19/WKT2000_aw/wiki/Getting-Started)
 
