@@ -15,30 +15,37 @@ GRTensorIII is provided as Maple package in the lib/ directory of the project. T
 
 This can be accomplished in a Maple session with a command like (changing the path to the directory on your system):
 
-libname := libname,"/User/peter/maple/grtensor/lib";
+libname := libname,"/User/peter/maple/grtensor/lib";  
+
 For Windows users (DOUBLE backslashes!!):
 
-libname := libname, "D:\\grtensor\\released\\grt3\\lib"
+libname := libname, "D:\\grtensor\\released\\grt3\\lib" 
+
 If the library is not found the cryptic error message will say something like: "with expects it's first argument to be of type...."
 
 Alternately, this command can be placed in the Maple init file in the home directory on your computer. See Maple Init File
 
 GRIII can then be loaded via:
 
-with(grtensor);
+_with(grtensor);_
+
 And the output will be:
 
-                         "GRTensor III"
-  "Copyright 2016, Peter Musgrave, Denis Pollney, Kayll Lake"
-                         "grtensor.org"
-[autoalias, gralter, grcalc, grcalcalter, grcomponent, grdebug, 
+                        "GRTensor III"
 
-  grdef, grdisplay, grinit, grload, grloaddef, grmap, groptions, 
+  _"Copyright 2016, Peter Musgrave, Denis Pollney, Kayll Lake"_
 
-  grsavedef, grtestinput, makeg, nptetrad, qload]
-It is then useful to ensure you have a suitable path set for loading and saving metrics. This is controlled by the global variable grOptionMetricPath. The current option settings are displayed with the command groptions();. The grtensor distribution includes a directory with some useful metrics in metrics/.
+                        "grtensor.org"
 
-grOptionMetricPath can be configured by assignment in the Maple session or set in your .mapleinit file.
+_[autoalias, gralter, grcalc, grcalcalter, grcomponent, grdebug,_
 
-GRTensorIII contains a new option variable grOptionMapletInput (default true). More recent Maple releases have made dialog box input the default mode. The interactive routines in GRTensorIII now use these dialogs by default. If this is not desired, set this option variable to false. See ?groptions for a description of all the options for GRTensorIII.
+  _grdef, grdisplay, grinit, grload, grloaddef, grmap, groptions,_
+
+  _grsavedef, grtestinput, makeg, nptetrad, qload]_
+
+It is then useful to ensure you have a suitable path set for loading and saving metrics. This is controlled by the global variable _grOptionMetricPath_. The current option settings are displayed with the command _groptions()_;. The grtensor distribution includes a directory with some useful metrics in _metrics/_.
+
+_grOptionMetricPath_ can be configured by assignment in the Maple session or set in your _.mapleinit file_.
+
+GRTensorIII contains a new option variable grOptionMapletInput (default _true_). More recent Maple releases have made dialog box input the default mode. The interactive routines in GRTensorIII now use these dialogs by default. If this is not desired, set this option variable to _false_. See _?groptions_ for a description of all the options for GRTensorIII.
 
