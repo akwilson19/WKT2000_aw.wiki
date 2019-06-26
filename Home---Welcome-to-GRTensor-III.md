@@ -1,4 +1,3 @@
-# Welcome to GRTensor III
 ## About
 
 GRTensorIII is an add-on package for the Maple computer algebra system.  
