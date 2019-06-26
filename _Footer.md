@@ -1,1 +1,1 @@
-GRTensor III - wiki footer - [Return to main page](https://github.com/akwilson19/WKT2000_aw/wiki)
+GRTensor III - wiki footer - [Return to home page](https://github.com/akwilson19/WKT2000_aw/wiki)
