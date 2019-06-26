@@ -1,5 +1,5 @@
 **Prototype Sidebar for GRTensor III**
-* [Welcome](https://github.com/akwilson19/WKT2000_aw/wiki)
+* [Home page](https://github.com/akwilson19/WKT2000_aw/wiki)
 
 **Install instructions**
 * [Install and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Install-and-Setup)
