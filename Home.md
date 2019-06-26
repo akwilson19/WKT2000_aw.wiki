@@ -2,7 +2,6 @@
 ## About
 
 GRTensorIII is an add-on package for the Maple computer algebra system.  
-It:
 * performs component and basis calculations for General Relativity
 * defines a large number of standard tensor, basis and NP objects 
 * allows new objects to be defined and calculated
