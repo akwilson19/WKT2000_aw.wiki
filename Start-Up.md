@@ -1,4 +1,3 @@
-# Startup
 The GRTensorIII package is distributed as Maple package. To start the GRTensorIII package, in a new Maple session ensure that the location of grtensor/lib is in the Maple path. It can be added by:
 
 libname := libname, "path";  
