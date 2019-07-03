@@ -9,6 +9,6 @@ This can be done multiple times without having to clear the results as GRTensor 
 * To clear all executed code on a page go to the Maple  
 -> Edit menu -> Remove Output -> From worksheet
 * For more information on working with Maple see their beginner Maple help doc
-* If you are having problems accessing GRTensor help check:  
+* Having problems accessing GRTensor help? Check:  
 are you in a Maple worksheet?  
 is the Maple lib path variable correctly set for that worksheet?
