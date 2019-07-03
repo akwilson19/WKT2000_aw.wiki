@@ -1,1 +1,3 @@
 GRTensor III - wiki footer - [Return to home page](https://github.com/akwilson19/WKT2000_aw/wiki)
+
+_GRTensorIII software and documentation is copyright 1994–2019 by the authors. GRTensorIII software and documentation is provided free of charge and without warranty. The authors retain any and all rights to the software known as GRTensorIII and its documentation. GRTensorIII development has been supported by the Natural Science and Engineering Research Council of Canada and the Advisory Research Committee of Queen’s University. MapleV is a trademark of Waterloo Maple Software._
