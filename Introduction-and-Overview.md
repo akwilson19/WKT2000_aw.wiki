@@ -17,13 +17,11 @@ Together these articles are intended to serve as both a user’s guide and comma
 
 It is not intended that the wiki pages be read linearly from start to finish. To begin, only the information from the first sections of the Specifying spacetimes and Calculating tensor components wiki pages are needed to perform some sophisticated calculations. Once familiarity with the interface is gained, the ability to define new tensors and build customized libraries, described in wiki page D: Defining new tensors, greatly increase the power of the package. For the first time user, probably the best way to approach the package is to study and execute some of the demonstrations available in the worksheets directory provided with the package, referring to these wiki pages and the online help as necessary.
 
-Major Releases:
+### Major Releases:
 
-### Release 2.00: Add junction and hypersurface capability.
+**Release 2.00**: Add junction and hypersurface capability
 
-
-
-### Release 1.00: GRTensorIII is a adaptation of GRTensorII version 1.50 developed in 1994-1999. It is primarily a refactoring of internal data representation with some updates to the ”modern” Maple environment.
+**Release 1.00**: GRTensorIII is a adaptation of GRTensorII version 1.50 developed in 1994-1999. It is primarily a refactoring of internal data representation with some updates to the ”modern” Maple environment
 
 * move all variables inside a scoped Maple package
 * include all extension objects from GRII (basic etc.) directly in the main package
@@ -33,6 +31,7 @@ Major Releases:
 
 The version of GRTensorIII described in these wiki pages runs within the Maple environment. It has been tested with Maple 2016 **2018?** in command line and worksheet mode. We encourage users to check back periodically for new versions of software, documentation, and demonstrations, at http:/github.com/grtensor/grtensor. This represents the ”official” version.
 
-GRTensorIII software is available with documentation and examples from https://github.com/grtensor/grtensor. Source code is available from https://github.com/grtensor/grtensor3src.
+GRTensorIII software is available with documentation and examples from https://github.com/grtensor/grtensor  
+Source code is available from https://github.com/grtensor/grtensor3src.
 
-Continue on the [Start Up](https://github.com/akwilson19/WKT2000_aw/wiki/Start-Up) page, or found in the menu list to the right
+Go to [Start Up](https://github.com/akwilson19/WKT2000_aw/wiki/Start-Up) page for more information, also found in the menu list to the right
