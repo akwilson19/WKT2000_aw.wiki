@@ -34,3 +34,5 @@ _GRTensorIII software and documentation is copyright 1994–2016 by the authors.
 The version of GRTensorIII described in these booklets runs within the Maple environment. It has been tested with Maple 2016 in command line and worksheet mode. We encourage users to check back periodically for new versions of software, documentation, and demonstrations, at http:/github.com/grtensor/grtensor. This represents the ”official” version.
 
 GRTensorIII software is available with documentation and examples from https://github.com/grtensor/grtensor. Source code is available from https://github.com/grtensor/grtensor3src.
+
+Continue on the [Start Up](https://github.com/akwilson19/WKT2000_aw/wiki/Start-Up) page
