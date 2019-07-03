@@ -29,9 +29,7 @@ It is not intended that the wiki pages be read linearly from start to finish. To
 * remove some seldom used commands (grloaddef, grsavedef, grloadobj, grsaveobj)
 * no changes have been made to the expressions used to define the standard tensor objects
 
-The version of GRTensorIII described in these wiki pages runs within the Maple environment. It has been tested with Maple 2016 **2018?** in command line and worksheet mode. We encourage users to check back periodically for new versions of software, documentation, and demonstrations, at http:/github.com/grtensor/grtensor. This represents the ”official” version.
+The version of GRTensorIII described in these wiki pages runs within the Maple environment. It has been tested with Maple 2018 in command line and worksheet mode. We encourage users to check back periodically for new versions of software, documentation, and demonstrations, at http:/github.com/grtensor/grtensor. This represents the ”official” version.
 
 GRTensorIII software is available with documentation and examples from https://github.com/grtensor/grtensor  
 Source code is available from https://github.com/grtensor/grtensor3src.
-
-Go to [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup) page for more information, also found in the menu list to the right
