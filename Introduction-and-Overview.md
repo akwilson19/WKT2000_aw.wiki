@@ -34,4 +34,4 @@ The version of GRTensorIII described in these wiki pages runs within the Maple e
 GRTensorIII software is available with documentation and examples from https://github.com/grtensor/grtensor  
 Source code is available from https://github.com/grtensor/grtensor3src.
 
-Go to [Start Up](https://github.com/akwilson19/WKT2000_aw/wiki/Start-Up) page for more information, also found in the menu list to the right
+Go to [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup) page for more information, also found in the menu list to the right
