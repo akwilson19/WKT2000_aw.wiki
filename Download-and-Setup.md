@@ -12,9 +12,9 @@ git clone https://github.com/grtensor/grtensor.git
 
 # 2. Setup
 
-GRTensorIII is downloaded as a package in the lib/ directory of the Maple project. This lib directory needs to be included in your Maple library path.
+GRTensorIII is downloaded as a package in the lib/ directory of the Maple project. This lib directory needs to be included in your Maple library path.  This can be done one of two ways:
 
-This can be accomplished in a Maple session with a command like (changing the path to the directory on your system):
+1. This can be accomplished in a Maple session with a command like (changing the path to the directory on your system):
 
 libname := libname,"/User/peter/maple/grtensor/lib";  
 
@@ -24,7 +24,7 @@ libname := libname, "D:\\grtensor\\released\\grt3\\lib"
 
 If the library is not found the cryptic error message will say something like: "with expects it's first argument to be of type...."
 
-Alternately, this command can be placed in the Maple init file in the home directory on your computer. See Maple Init File
+2. Alternately, this command can be placed in the Maple init file in the home directory on your computer. See Maple Init File
 
 GRIII can then be loaded via:
 
