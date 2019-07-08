@@ -1,18 +1,6 @@
 # GRTensorIII
 
-## Download
-
-### Non-GIT users:
-
-1. Click the "Code" tab in the GitHub toolbar at the top of this page  
-2. Click the green "Clone or Download" button on the right-hand side of the "Code" tab page  
-3. Select "Download ZIP"  
-### Git Users
-
-Clone the repository in a directory on your computer.  
-git clone https://github.com/grtensor/grtensor.git 
-
-Once you have downloaded the program see [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup) for more information.
+See [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup) for more information on this.
 ***
 
 * [Release Notes](https://github.com/akwilson19/WKT2000_aw/wiki/Release-Notes)
