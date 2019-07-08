@@ -44,4 +44,4 @@ _[autoalias, gralter, grcalc, grcalcalter, grcomponent, grdebug,_
 
 GRTensorIII contains a new option variable grOptionMapletInput (default _true_). More recent Maple releases have made dialog box input the default mode. The interactive routines in GRTensorIII now use these dialogs by default. If this is not desired, set this option variable to _false_. See _?groptions_ for a description of all the options for GRTensorIII.
 
-GRTensor III is now ready to use.  For details on ho two proceed see Getting Started.
+GRTensor III is now ready to use.  For details on ho two proceed see [Getting Started](https://github.com/akwilson19/WKT2000_aw/wiki/Getting-Started).
