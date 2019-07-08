@@ -10,7 +10,7 @@
 ### Git Users
 
 Clone the repository in a directory on your computer.  
--- git clone https://github.com/grtensor/grtensor.git --
+git clone https://github.com/grtensor/grtensor.git 
 
 Once you have downloaded the program see [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup) for more information.
 ***
