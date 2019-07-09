@@ -7,8 +7,8 @@
 3. Select "Download ZIP"
 ### Git Users
 
-Clone the repository in a directory on your computer  
-git clone https://github.com/grtensor/grtensor.git
+> Clone the repository in a directory on your computer   
+> git clone https://github.com/grtensor/grtensor.git
 
 # 2. Setup
 
@@ -17,7 +17,7 @@ GRTensorIII is downloaded as a package in the lib/ directory of the Maple projec
 ### In a Maple session change the path to the directory on your system:  
 (each worksheet is considered a session)
 
-**Example:**  libname := libname,"/User/peter/maple/grtensor/lib";  
+> libname := libname,"/User/peter/maple/grtensor/lib";  
  
 If the library is not found Maple will report the cryptic error message: "with expects it's first argument to be of type...."
 
