@@ -3,8 +3,10 @@
 There are multiple approaches to getting started with GRTensor:
 
 1. consult the built in help:  
-* ?grtensor and  
-* ?grt_commands  
+> ?grtensor and  
+> ?grt_commands   
+
+
 are a good starting point
 
 2. open one of the sample worksheets in the worksheets directory  
