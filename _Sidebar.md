@@ -14,5 +14,5 @@
 * [Worksheets](https://github.com/akwilson19/WKT2000_aw/wiki/Worksheets)
 
 **Help**
-* [Help?](https://github.com/akwilson19/WKT2000_aw/wiki/Help-%3F)
+* [Quick Reference Guide](https://github.com/akwilson19/WKT2000_aw/wiki/Help-%3F)
 * [Troubleshooting and FAQs](https://github.com/akwilson19/WKT2000_aw/wiki/Troubleshooting---FAQs)
