@@ -22,6 +22,6 @@ It:
 * has been validated on Mac (ElCap/Sierra), Linux (Ubuntu 14.04) using Maple 2015 and 2016
 Please report any compatibility issues to the support email grtensor3@gmail.com.
 
-GRTensorIII requires Maple 18 or later to run. This can be found at: http://www.maplesoft.com/
+GRTensorIII requires Maple 17 or later to run. This can be found at: http://www.maplesoft.com/
 
 **For more information see Sidebar**
