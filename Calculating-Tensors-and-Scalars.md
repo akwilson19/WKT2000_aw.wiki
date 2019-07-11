@@ -10,23 +10,23 @@ Only the index down versions are shown. GRIII can automatically adjust to reques
 
 Ann: Can we put a table here?
 
-g(dn,dn)   metric tensor
+`g(dn,dn)`   metric tensor
 
-Chr(dn,dn,up) Christoffel symbol of the second kind
+`Chr(dn,dn,up)` Christoffel symbol of the second kind
 
-R(dn,dn,dn,dn) Riemann tensor
+`R(dn,dn,dn,dn)` Riemann tensor
 
-R(dn,dn) Ricci tensor
+`R(dn,dn)` Ricci tensor
 
-G(dn,dn) Einstein tensor
+`G(dn,dn)` Einstein tensor
 
-C(dn,dn,dn,dn) Weyl tensor
+`C(dn,dn,dn,dn)` Weyl tensor
 
-RicciSq Ricci scalar
+`RicciSq` Ricci scalar
 
-detg determinant of the metric tensor
+`detg` determinant of the metric tensor
 
-(for a more complete list see ?grt_objects. To define new objects see ?grdefine)
+(for a more complete list see ?`grt_objects`. To define new objects see `?grdefine`)
 
 
 ## Commands
