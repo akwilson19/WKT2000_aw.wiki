@@ -14,4 +14,12 @@ or
 
 `spacetime(schw, coord=[t,r,theta,phi],g[t,t]=-f(r), g[r,r]=1/f(r), g[theta,theta]=r^2, g[phi,phi]=r^2*sin(theta)^2);`
 
+Once a spacetime has been defined then components of built in tensors or definitions of new tensor can be computed, simplified and displayed. 
+
+If the spacetime command is used more than once in a Maple worksheet, the most recently defined spacetime will be considered the default for all commands. To change the default to a previously defined spacetime the `grmetric()` command can be used with the spacetime name i.e. `grmetric(schw);`
+
+A spacetime can be saved to a file using `grsaveg( name, "path")`. The file will be saved in path as the file `name.mpl`
+
+The command `grload()` will open a file chooser to allow a previously saved spacetime to be loaded into a Mapleworksheet.
+
 
