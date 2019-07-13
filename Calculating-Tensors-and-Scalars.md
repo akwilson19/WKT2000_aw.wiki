@@ -8,23 +8,16 @@ To calculate one of the pre-defined tensor objects the command grcalc() is used.
 ## Commonly Referenced Objects
 Only the index down versions are shown. GRIII can automatically adjust to requests for other index configurations. Adding the terms `cdn` or `cup` after the indices will automatically generate the appropriate covariant derivative of the tensor. 
 
-Ann: Can we put a table here?
-
-`g(dn,dn)`   metric tensor
-
-`Chr(dn,dn,up)` Christoffel symbol of the second kind
-
-`R(dn,dn,dn,dn)` Riemann tensor
-
-`R(dn,dn)` Ricci tensor
-
-`G(dn,dn)` Einstein tensor
-
-`C(dn,dn,dn,dn)` Weyl tensor
-
-`RicciSq` Ricci scalar
-
-`detg` determinant of the metric tensor
+| Object | Description |  
+| --- | --- |  
+| `g(dn,dn)` | metric tensor |  
+| `Chr(dn,dn,up)` | Christoffel symbol of the second kind |   
+| `R(dn,dn,dn,dn)` | Riemann tensor |   
+| `R(dn,dn)` | Ricci tensor |   
+| `G(dn,dn)` | Einstein tensor |  
+| `C(dn,dn,dn,dn)` | Weyl tensor |   
+| `RicciSq` | Ricci scalar |  
+| `detg` | determinant of the metric tensor |   
 
 (for a more complete list see ?`grt_objects`. To define new objects see `?grdefine`)
 
