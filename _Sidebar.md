@@ -10,7 +10,7 @@
 **Other Documents**
 * [Introduction and Overview](https://github.com/akwilson19/WKT2000_aw/wiki/Introduction-and-Overview)
 * [Input of Spacetimes](https://github.com/akwilson19/WKT2000_aw/wiki/Input-of-Spacetimes)
-* [Calculating Components](https://github.com/akwilson19/WKT2000_aw/wiki/Calculating-Components)
+* [Calculating Components](https://github.com/akwilson19/WKT2000_aw/wiki/Calculating-Tensors-and-Scalars)
 * [Defining New Tensors](https://github.com/akwilson19/WKT2000_aw/wiki/Defining-New-Tensors)
 * [Worksheets](https://github.com/akwilson19/WKT2000_aw/wiki/Worksheets)
 
