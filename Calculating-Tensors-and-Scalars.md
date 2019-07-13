@@ -1,5 +1,5 @@
 
-The most common operations in GRTensor are the definition, calculation and simplification of the components of tensors in the spacetime. Definitions are provided for all of the commonly used tensors. A full list can be found on the `?grt_objects` help screen. 
+The most common operations in GRTensor are the definition, calculation, and simplification of the components of tensors in the spacetime. Definitions are provided for all of the commonly used tensors. A full list can be found on the `?grt_objects` help screen. 
 
 To indicate a tensor object in GRTensor a Maple function expression is used. The name of the function is the tensor name and the arguments specify the number and type of indices. For example the covariant (indices down) metric tensor is `g(dn,dn)`; the contravariant version of the same tensor is `g(up,up)`. A scalar object in GRIII is a name in Maple. For example the Ricci scalar is `RicciSq`.
 
@@ -39,7 +39,7 @@ Three commands are used most frequently within a GRTensorIII session:
 
 `gralter()` applies simplification routines to tensors;
 
-It is common to want to calculate, then display or alter and then display. This can be done with the commands: `grcalcd()` and `gralterd()`.
+It is common to want to calculate, then display; or alter, then display. This can be done with the commands: `grcalcd()` and `gralterd()`.
 
 Thus, to calculate the covariant Ricci tensor for the predefined Kerr metric, we might use the command sequence
 
@@ -61,7 +61,7 @@ The first command applies trigonometric simplification to the components of `R(d
 Note that for a more complicated metric, it may be the case that it is better to carry out the computation in stages. That is, we can first calculate the Christoffel symbols and apply
 simplifications, then the Ricci tensor, and finally, for instance, the Ricci scalar.  
 
-A number of alternate simplification routines exist within `gralter()`, including trigonometric, radical, expansion and factorization techniques. The command `grmap()` can also be used to apply
+A number of alternate simplification routines exist within `gralter()`, including trigonometric, radical, expansion, and factorization techniques. The command `grmap()` can also be used to apply
 any Maple function to the components of a tensor.
  
 The commands listed in this Section are described in more detail in Booklet C: Calculating tensor components. The calculation of objects in a coordinate basis is described in Booklet E: Bases and tetrads.
