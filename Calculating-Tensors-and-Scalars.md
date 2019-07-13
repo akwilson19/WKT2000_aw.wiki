@@ -51,10 +51,10 @@ are not obviously zero as we would expect. The following commands are needed:
 
 The first command applies trigonometric simplification to the components of `R(dn,dn)`. Upon using `grdisplay()`, we see that the the simplification has indeed reduced the components to zero.  
 
-Note that for a more complicated metric, it may be the case that it is better to carry out the computation in stages. That is, we can first calculate the Christoffel symbols and apply
-simplifications, then the Ricci tensor, and finally, for instance, the Ricci scalar.  
+**Note** for a more complicated metric, it may be the case that it is better to carry out the computation in stages. That is, we can first calculate the Christoffel symbols and apply simplifications, then the Ricci tensor, and finally, for instance, the Ricci scalar.  
 
 A number of alternate simplification routines exist within `gralter()`, including trigonometric, radical, expansion, and factorization techniques. The command `grmap()` can also be used to apply
 any Maple function to the components of a tensor.
  
-The commands listed in this Section are described in more detail in Booklet C: Calculating tensor components. The calculation of objects in a coordinate basis is described in Booklet E: Bases and tetrads.
+The commands listed in this Section are described in more detail in Booklet C: Calculating tensor components.  
+The calculation of objects in a coordinate basis is described in Booklet E: Bases and tetrads.
