@@ -7,4 +7,11 @@ The most common workflow for GRTensorIII is:
 
 From this point users may opt to define new tensors/scalars and repeat steps 3-5 above. They may also elect to apply other Maple functions to the results they have calculated. 
 
-The commands to accomplish this workflow are:
+The commands to accomplish these steps are provided in explanations below:
+
+### Load the GRTensorIII package
+
+See the instructions <LINK> for details on libname/path setup. 
+
+This is done using `with(grtensor);`
+
