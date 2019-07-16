@@ -1,9 +1,7 @@
 The most common workflow for GRTensorIII is:
 1. Load the GRTensorIII package
 2. Specify or load a spacetime
-3. Calculate tensors or scalars of interest
-4. Display the results
-5. If necessary, apply simplification and then re-display
+3. Calculate tensors or scalars of interest, alter and display
 
 From this point users may opt to define new tensors/scalars and repeat steps 3-5 above. They may also elect to apply other Maple functions to the results they have calculated. 
 
@@ -21,7 +19,7 @@ Typically a spacetime will be defined at the beginning of the worksheet by using
 
 Spacetime metrics can be saved to files with `grsaveg()` and loaded with `grload()` if desired. 
 
-### 3) Calculate tensors or scalars of interest
+### 3) Calculate tensors or scalars of interest, alter and display
 
 The commands commonly used for calculating, altering and displaying objects or interest are `grcalc()`, `gralter()` and `grdisplay()`. It is common to want to calculate and display, or to alter and display; this can be done with `grcalcd()` and `gralterd()`.
 
