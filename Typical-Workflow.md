@@ -9,7 +9,7 @@ The commands to accomplish these steps are provided in explanations below:
 
 ### 1) Load the GRTensorIII package
 
-See the instructions <LINK> for details on libname/path setup. 
+See the instructions in [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup) for details on libname/path setup. 
 
 This is done using `with(grtensor);`
 
