@@ -1,4 +1,4 @@
-GRTensorIII provides a number of typical scalars and tensors but in many cases there will be new objects required in a Maple session. The command `grdef()` provides a mechanism to do this. This wiki page provides an simple introduction to the capabilities of `grdef()`. A more comprehensive description is provided in the grdef manual LINK-to-grdef.pdf.
+GRTensorIII provides a number of typical scalars and tensors but in many cases there will be new objects required in a Maple session. The command `grdef()` provides a mechanism to do this. This wiki page provides an simple introduction to the capabilities of `grdef()`. A more comprehensive description is provided in the grdef manual [grDef](https://github.com/akwilson19/WKT2000_aw/blob/master/doc_worksheets/grDef.pdf).
 
 The first argument in a grdef command is a string that defined the name and index configuration of the new object and optionally provides an expression defining it. Within this string index names are placed inside curly parenthesis {} separated by spaces. By default an index is assumed covariant/down unless preceded by a ^ symbol.
 
