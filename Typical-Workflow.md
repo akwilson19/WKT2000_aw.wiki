@@ -15,7 +15,7 @@ This is done using `with(grtensor);`
 
 ### 2) Specify (or load) a spacetime
 
-Typically a spacetime will be defined at the beginning of the worksheet by using the `spacetime()` command. See <LINK - Entering Spacetimes>. This has the advantage of making the spacetime definition explicit and ensuring that the worksheet is self-contained and portable.
+Typically a spacetime will be defined at the beginning of the worksheet by using the `spacetime()` command. See [Input of Spacetimes](https://github.com/akwilson19/WKT2000_aw/wiki/Input-of-Spacetimes). This has the advantage of making the spacetime definition explicit and ensuring that the worksheet is self-contained and portable.
 
 Spacetime metrics can be saved to files with `grsaveg()` and loaded with `grload()` if desired. 
 
