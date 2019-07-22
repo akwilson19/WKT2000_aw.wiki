@@ -16,7 +16,7 @@ Contractions, by means of dummy indices in a definition, work in the expected wa
 `   grdef("T1{a b} := R{a c d b} * R{^c ^d}"); `
 will perform a summation over the c and d indices. grdef will check that a dummy index occurs once down and once up. 
 
-Definition of the components of a vector is a common operation and a special for of grdef is provided:
+Definition of the components of a vector is a common operation and a special form of grdef is provided:
 `   grdef(" v{^a} := [m/r, 0, 0, r*sin(theta)]");`.
 This defines the vector v and initializes the components. 
 
