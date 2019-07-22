@@ -1,6 +1,6 @@
 GRTensorIII provides a number of typical scalars and tensors, but in many cases there will be new objects required in a Maple session. The command `grdef()` provides a mechanism to do this. This wiki page provides a simple introduction to the capabilities of `grdef()`. A more comprehensive description is provided in the [grDef](https://github.com/akwilson19/WKT2000_aw/blob/master/doc_worksheets/grDef.pdf) manual, also found on the [Worksheets](https://github.com/akwilson19/WKT2000_aw/wiki/Worksheets) page.
 
-The first argument in a grdef command is a string that defines the name and index configuration of the new object and optionally provides an expression defining it. Within this string index names are placed inside curly parenthesis {} separated by spaces. By default an index is assumed covariant/down unless preceded by a ^ symbol.
+The first argument in a grdef command is a string that defines the name and index configuration of the new object and optionally provides an expression defining it. Within this string, index names separated by a space, are placed inside curly parenthesis {}. By default an index is assumed covariant/down unless preceded by a ^ symbol.
 
 For example: grdef("A{a ^b}") define a new object A with one covariant/down index and one contravariant/up index. In this case no definition is provided and when a calculation requires this object, Maple will prompt the user to enter the components. 
 
