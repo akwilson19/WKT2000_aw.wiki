@@ -3,7 +3,7 @@ The most common workflow for GRTensorIII is:
 2. Specify or load a spacetime
 3. Calculate tensors or scalars of interest, alter and display
 
-From this point users may opt to define new tensors/scalars and repeat steps 3-5 above. They may also elect to apply other Maple functions to the results they have calculated. 
+From this point users may opt to define new tensors/scalars and repeat step 3 above. They may also elect to apply other Maple functions to the results they have calculated. 
 
 The commands to accomplish these steps are provided in explanations below:
 
