@@ -1,5 +1,5 @@
 
-The most common operations in GRTensor are the definition, calculation, and simplification of the components of tensors in the spacetime. Definitions are provided for all of the commonly used tensors. For a complete list, the Maple help page can be accessed by typing `?grt_objects` in a Maple worksheet. This provides a list of help objects. 
+The most common operations in GRTensor are the definition, calculation, and simplification of the components of tensors in the spacetime. Definitions are provided for all of the commonly used tensors. A full list can be found on the `?grt_objects` help screen. 
 
 To indicate a tensor object in GRTensor a Maple function expression is used. The name of the function is the tensor name and the arguments specify the number and type of indices. For example the covariant (indices down) metric tensor is `g(dn,dn)`; the contravariant version of the same tensor is `g(up,up)`. A scalar object in GRIII is a name in Maple. For example the Ricci scalar is `RicciSq`.
 
