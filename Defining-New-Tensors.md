@@ -2,9 +2,9 @@ GRTensorIII provides a number of typical scalars and tensors, but in many cases 
 
 The first argument in a grdef command is a string that defines the name and index configuration of the new object and optionally provides an expression defining it. Within this string, index names separated by a space, are placed inside curly parenthesis {}. By default an index is assumed covariant/down unless preceded by a ^ symbol.
 
-For example: grdef("A{a ^b}") define a new object A with one covariant/down index and one contravariant/up index. In this case no definition is provided and when a calculation requires this object, Maple will prompt the user to enter the components. 
+For example: `grdef("A{a ^b}")` define a new object A with one covariant/down index and one contravariant/up index. In this case no definition is provided and when a calculation requires this object, Maple will prompt the user to enter the components. 
 
-A definition can be optionally provided by using the ":=" assignment designation and then providing an expression that makes reference to existing/known scalars or tensors. This expression can also reference standard Maple functions. 
+A definition can be optionally provided by using the `:=` assignment designation and then providing an expression that makes reference to existing/known scalars or tensors. This expression can also reference standard Maple functions. 
 
 For example we can re-define the Einstein tensor under a new name as:
 
