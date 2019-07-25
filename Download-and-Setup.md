@@ -30,16 +30,16 @@ GRIII can then be loaded via:
 
 And the output will be:
 
-                        "GRTensor III"
+                      `  "GRTensor III"`
 
-  _"Copyright 2016, Peter Musgrave, Denis Pollney, Kayll Lake"_
+  `"Copyright 2016, Peter Musgrave, Denis Pollney, Kayll Lake"`
 
-                        "grtensor.org"
+                        `"grtensor.org"`
 
-_[autoalias, gralter, grcalc, grcalcalter, grcomponent, grdebug,_
+`[autoalias, gralter, grcalc, grcalcalter, grcomponent, grdebug,`
 
-  _grdef, grdisplay, grinit, grload, grloaddef, grmap, groptions,_
+  `grdef, grdisplay, grinit, grload, grloaddef, grmap, groptions,`
 
-  _grsavedef, grtestinput, makeg, nptetrad, qload]_
+  `grsavedef, grtestinput, makeg, nptetrad, qload]`
 
 GRTensor III is now ready to use.  For details on ho two proceed see [Getting Started](https://github.com/akwilson19/WKT2000_aw/wiki/Getting-Started).
