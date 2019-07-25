@@ -26,7 +26,7 @@ See [Maple Init File](https://www.maplesoft.com/support/help/maple/view.aspx?pat
 
 GRIII can then be loaded via:
 
-_with(grtensor);_
+`with(grtensor);`
 
 And the output will be:
 
