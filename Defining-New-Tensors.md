@@ -10,7 +10,7 @@ For example we can re-define the Einstein tensor under a new name as:
 
 `   grdef(" myG{a b} := R{a b} - (1/2)Ricciscalar*g{a b}");`
 
-grdef will check to ensure that the listing indices occur in each part of defining expression. 
+grdef will check to ensure that the listing indices occur in each part of the defining expression. 
 
 Contractions, by means of dummy indices in a definition, work in the expected way. For example:
 `   grdef("T1{a b} := R{a c d b} * R{^c ^d}"); `
