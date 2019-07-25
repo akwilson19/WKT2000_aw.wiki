@@ -36,16 +36,16 @@ It is common to want to calculate, then display; or alter, then display. This ca
 
 Thus, to calculate the covariant Ricci tensor for the predefined Kerr metric, we might use the command sequence
 
-> grcalc ( R(dn,dn) ):  
-> grdisplay ( R(dn,dn) ):  
+`grcalc ( R(dn,dn) ):`  
+`grdisplay ( R(dn,dn) ):`  
 
 **Image Here**
 
 At this point, since no simplifications of the results have been applied, the components of Ricci
 are not obviously zero as we would expect. The following commands are needed:
 
-> gralter ( R(dn,dn), trig ):  
-> grdisplay ( R(dn,dn) ):  
+`gralter ( R(dn,dn), trig ): ` 
+`grdisplay ( R(dn,dn) ): ` 
 
 **IMage here**
 
