@@ -21,7 +21,7 @@ Spacetime metrics can be saved to files with `grsaveg()` and loaded with `grload
 
 ### 3) Calculate tensors or scalars of interest, alter and display
 
-The commands commonly used for calculating, altering and displaying objects or interest are `grcalc()`, `gralter()` and `grdisplay()`. It is common to want to calculate and display, or to alter and display; this can be done with `grcalcd()` and `gralterd()`.
+The commands commonly used for calculating, altering and displaying objects of interest are `grcalc()`, `gralter()` and `grdisplay()`. It is common to want to calculate and display, or to alter and display; this can be done with `grcalcd()` and `gralterd()`.
 
 For a list of common objects see [Calculating Components](https://github.com/akwilson19/WKT2000_aw/wiki/Calculating-Tensors-and-Scalars). For a complete list, the Maple help page can be accessed by typing `?grt_objects` in a Maple worksheet. This provides a list of help objects.
 
