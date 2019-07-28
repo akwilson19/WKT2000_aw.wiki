@@ -1,4 +1,3 @@
-Reference Material will be placed
 
 | Command | Description |  
 | --- | --- |  
@@ -16,4 +15,4 @@ Reference Material will be placed
 | `grmakeg` | standard program used to enter the data required to specify a spacetime geometry in GRTensorIII |  
 | `spacetime` | defines a new spacetime assigning it the name <name> |  
 
-(for a more complete list see `?grt_objects`. To define new objects see `?grdefine`)
+(for a more complete list see `?grtensor` and `?grt_commands`)
