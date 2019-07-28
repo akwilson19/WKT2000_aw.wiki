@@ -5,4 +5,4 @@ See [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-
 * a slash / must start a path string   
 * To clear all executed code on a page go to the Maple  
 -> Edit menu -> Remove Output -> From worksheet
-* For more information on working with Maple see their beginner Maple help doc
+* For more information on working with Maple go to the [Maple Portal](https://www.maplesoft.com/support/help/Maple/view.aspx?path=MaplePortal)
