@@ -19,8 +19,8 @@ GRTensorIII is downloaded as a package in the lib/ directory of the Maple projec
 
 `libname := libname,"/User/peter/maple/grtensor/lib";`  
  
-If the library is not found Maple will report the cryptic error message: "with expects it's first argument to be of type...."
-
+If the library is not found Maple will report the cryptic error message:  
+![Library not found](https://github.com/akwilson19/WKT2000_aw/blob/master/ErrorMsg.png)
 
 ### Place the path, to your directory, in the Maple init file in the home directory on your computer.  
 See [Maple Init File](https://www.maplesoft.com/support/help/maple/view.aspx?path=worksheet/reference/initialization)
@@ -43,4 +43,4 @@ And the output will be:
 
   `grsavedef, grtestinput, makeg, nptetrad, qload]`
 
-GRTensor III is now ready to use.  For details on ho two proceed see [Getting Started](https://github.com/akwilson19/WKT2000_aw/wiki/Getting-Started).
+GRTensor III is now ready to use.  For details on how to proceed see [Getting Started](https://github.com/akwilson19/WKT2000_aw/wiki/Getting-Started).
