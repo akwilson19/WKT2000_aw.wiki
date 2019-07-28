@@ -15,11 +15,12 @@
 GRTensorIII is downloaded as a package in the lib/ directory of the Maple project. This lib directory needs to be included in your Maple library path.  This can be done one of two ways:
 
 ### In a Maple session change the path to the directory on your system:  
-(each worksheet is considered a session)
+(each worksheet is considered a separate session)
 
-> libname := libname,"/User/peter/maple/grtensor/lib";  
+`libname := libname,"/User/peter/maple/grtensor/lib";`  
  
 If the library is not found Maple will report the cryptic error message: "with expects it's first argument to be of type...."
+
 
 ### Place the path, to your directory, in the Maple init file in the home directory on your computer.  
 See [Maple Init File](https://www.maplesoft.com/support/help/maple/view.aspx?path=worksheet/reference/initialization)
