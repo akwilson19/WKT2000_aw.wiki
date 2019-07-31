@@ -7,23 +7,23 @@
 3. Select "Download ZIP"
 ### Git Users
 
-> Clone the repository in a directory on your computer   
-> git clone https://github.com/grtensor/grtensor.git
+Clone the repository in a directory on your computer   
+`git clone https://github.com/grtensor/grtensor.git`
 
 # 2. Setup
 
-GRTensorIII is downloaded as a package in the lib/ directory of the Maple project. This lib directory needs to be included in your Maple library path.  This can be done one of two ways:
+GRTensorIII is downloaded as a package in the `lib/` directory of the Maple project. This lib directory needs to be included in your Maple library path.  This can be done one of two ways:
 
-### In a Maple session change the path to the directory on your system:  
-(each worksheet is considered a separate session)
+### 1. In a Maple session change the path to the directory on your system:  
+(each worksheet is considered a separate session, so if this method is used the path must be set for each new worksheet)
 
 `libname := libname,"/User/peter/maple/grtensor/lib";`  
  
 If the library is not found Maple will report the cryptic error message:  
 ![Library not found](https://github.com/akwilson19/WKT2000_aw/blob/master/ErrorMsg.png)
 
-### Place the path, to your directory, in the Maple init file in the home directory on your computer.  
-See [Maple Init File](https://www.maplesoft.com/support/help/maple/view.aspx?path=worksheet/reference/initialization)
+### 2. Place the path, to your directory, in the Maple init file in the home directory on your computer.  
+See [Maple Init File](https://www.maplesoft.com/support/help/maple/view.aspx?path=worksheet/reference/initialization) for more information.
 
 GRIII can then be loaded via:
 
