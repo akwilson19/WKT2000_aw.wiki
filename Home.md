@@ -1,6 +1,6 @@
 # GRTensorIII
 
-See [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup) for more information on this.
+See [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup) for more information on installing this package.
 ***
 
 * [Release Notes](https://github.com/akwilson19/WKT2000_aw/wiki/Release-Notes)
@@ -20,6 +20,7 @@ It:
 * allows the entry of new spacetimes in tensor or basis form interactively
 * is intended to work on all platforms (PC, Mac or Linux)
 * has been validated on Mac (ElCap/Sierra) and Linux (Ubuntu 14.04) using Maple 2015 to 2018  
+
 Please report any compatibility issues to the support email grtensor3@gmail.com
 
 GRTensorIII requires Maple 2015 or later to run. This can be found at: http://www.maplesoft.com/
