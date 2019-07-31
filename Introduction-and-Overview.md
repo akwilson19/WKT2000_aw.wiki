@@ -8,14 +8,14 @@ This wiki page introduces a number of characteristics and features of the GRTens
 
  wiki page
 * [Input of Spacetimes](https://github.com/akwilson19/WKT2000_aw/wiki/Input-of-Spacetimes)
-* [Calculating Components](https://github.com/akwilson19/WKT2000_aw/wiki/Calculating-Tensors-and-Scalars)
+* [Calculating Components](https://github.com/akwilson19/WKT2000_aw/wiki/Calculating-Components)
 * [Defining New Tensors](https://github.com/akwilson19/WKT2000_aw/wiki/Defining-New-Tensors)
 * E: Bases and tetrads  (DO WE NEED A PAGE FOR THIS?  OR REMOVE IT FROM THIS LIST?)
 * F: Hypersurfaces, Junctions and Shells  (DO WE NEED A PAGE FOR THIS?  OR REMOVE IT FROM THIS LIST?)
 
 Together these articles are intended to serve as both a user’s guide and command reference for the GRTensorIII package. Unfortunately because of this dual purpose, there are some shortfalls in their ability to perform each task: Someone looking for tutorial information might find themselves buried in uninteresting technical points, while experienced users will find some sections overly pedagogic.
 
-It is not intended that the wiki pages be read linearly from start to finish. To begin, only the information from the first sections of the [Input of Spacetimes](https://github.com/akwilson19/WKT2000_aw/wiki/Input-of-Spacetimes) and [Calculating Components](https://github.com/akwilson19/WKT2000_aw/wiki/Calculating-Tensors-and-Scalars) wiki pages are needed to perform some sophisticated calculations. Once familiarity with the interface is gained, the ability to define new tensors and build customized libraries, described on wiki page [Defining New Tensors](https://github.com/akwilson19/WKT2000_aw/wiki/Defining-New-Tensors), greatly increase the power of the package. For the first time user, probably the best way to approach the package is to study and execute some of the demonstrations available in the worksheets directory provided with the package, referring to these wiki pages and the online help as necessary.
+It is not intended that the wiki pages be read linearly from start to finish. To begin, only the information from the first sections of the [Input of Spacetimes](https://github.com/akwilson19/WKT2000_aw/wiki/Input-of-Spacetimes) and [Calculating Components](https://github.com/akwilson19/WKT2000_aw/wiki/Calculating-Components) wiki pages are needed to perform some sophisticated calculations. Once familiarity with the interface is gained, the ability to define new tensors and build customized libraries, described on wiki page [Defining New Tensors](https://github.com/akwilson19/WKT2000_aw/wiki/Defining-New-Tensors), greatly increase the power of the package. For the first time user, probably the best way to approach the package is to study and execute some of the demonstrations available in the worksheets directory provided with the package, referring to these wiki pages and the online help as necessary.
 
 The version of GRTensorIII described in these wiki pages runs within the Maple environment. It has been tested with Maple 2018 in command line and worksheet mode. We encourage users to check back periodically for new versions of software, documentation, and demonstrations, at http:/github.com/grtensor/grtensor. This represents the ”official” version.
 
