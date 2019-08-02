@@ -19,7 +19,7 @@ It:
 * is used to calculate objects of interest in specific spacetimes
 * allows the entry of new spacetimes in tensor or basis form interactively
 * is intended to work on all platforms (PC, Mac or Linux)
-* has been validated on Mac (ElCap/Sierra) and Linux (Ubuntu 14.04) using Maple 2015 to 2018  
+* has been validated on Mac (ElCap/Sierra) and Linux (Ubuntu 14.04) using Maple 2015 to 2019 
 
 Please report any compatibility issues to the support email grtensor3@gmail.com
 
